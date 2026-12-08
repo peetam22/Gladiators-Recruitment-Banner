@@ -1,0 +1,9 @@
+<center>
+  <a href="/forums.php#/p=threads&amp;f=24&amp;t=16628559&amp;b=0&amp;a=0">
+    <img
+      style="height: auto; border: 1px solid #51452c;"
+      src="https://editor.torn.com/77cf1a33-8039-4244-bdb2-0da0c2f7247b-2268033.gif"
+      alt="Visit the Gladiators faction profile"
+    />
+  </a>
+</center>
